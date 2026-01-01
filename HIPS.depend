@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1703413111 source:c:\users\anik hasan\desktop\medireport\hips\copy.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1703486305 source:c:\users\anik hasan\desktop\medireport\hips\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"ValidateUser.h"
+
+1703414138 c:\users\anik hasan\desktop\medireport\hips\validateuser.h
+
+1703413565 source:c:\users\anik hasan\desktop\medireport\hips\src\validateuser.cpp
+	"ValidateUser.h"
+
+1703413565 c:\users\anik hasan\desktop\medireport\hips\include\validateuser.h
+
+1703414146 source:c:\users\anik hasan\desktop\medireport\hips\validateuser.c
+
+1703413565 source:c:\users\anik hasan\desktop\medireport\hips - regenerate\src\validateuser.cpp
+	"ValidateUser.h"
+
+1703413565 c:\users\anik hasan\desktop\medireport\hips - regenerate\include\validateuser.h
+
+1703488010 source:c:\users\anik hasan\desktop\medireport\hips - regenerate\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"ValidateUser.h"
+
+1703414138 c:\users\anik hasan\desktop\medireport\hips - regenerate\validateuser.h
+
